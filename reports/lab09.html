@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Лабораторна робота №9</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; color: #1a1a1a;
+          line-height: 1.5; font-size: 10.5pt; max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 20pt; border-bottom: 3px solid #3f51b5; padding-bottom: 6px; }
+  h2 { font-size: 14pt; color: #303f9f; margin-top: 22px; }
+  h3 { font-size: 12pt; }
+  p { text-align: justify; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  th, td { border: 1px solid #bdbdbd; padding: 6px 9px; text-align: left; }
+  th { background: #e8eaf6; }
+  code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
+  pre { background: #f7f7f7; border: 1px solid #ddd; padding: 10px;
+         overflow-x: auto; font-size: 8.5pt; white-space: pre-wrap; }
+  img { max-width: 46%; max-height: 520px; display: inline-block;
+         margin: 4px 1%; border: 1px solid #ddd; border-radius: 6px;
+         vertical-align: top; }
+  a { color: #303f9f; word-break: break-all; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 18px 0; }
+</style>
+</head>
+<body>
+<h1>Лабораторна робота №9</h1>
+<p><strong>Робота з формами</strong></p>
+<p><strong>Варіант:</strong> 8 · <strong>Група:</strong> КН-31з · <strong>Виконав:</strong> Назарчук Артем</p>
+<p><strong>Дисципліна:</strong> Мобільна розробка на Flutter</p>
+<p><strong>Репозиторій:</strong> <a href="https://github.com/devnazarchuk/uni-10-flutter-labs">https://github.com/devnazarchuk/uni-10-flutter-labs</a></p>
+<hr />
+<h2>Завдання</h2>
+<p>Реалізувати UI трьох екранів та додати валідацію значень полів.</p>
+<h2>Правила валідації</h2>
+<ul>
+<li>усі поля обов'язкові до заповнення;</li>
+<li>довжина пароля — не менше 7 символів;</li>
+<li>email перевіряється регулярним виразом;</li>
+<li>для поля «Name» виводиться окреме повідомлення <code>Enter your name</code>.</li>
+</ul>
+<h2>Виконання</h2>
+<p>Кожен екран містить <code>Form</code> з <code>GlobalKey&lt;FormState&gt;</code> та <code>TextFormField</code>.
+Валідатори винесені в <code>widgets/validators.dart</code>:</p>
+<ul>
+<li><code>validateRequired</code> — перевірка на порожнє значення;</li>
+<li><code>validateEmail</code> — обов'язковість + перевірка формату email;</li>
+<li><code>validatePassword</code> — обов'язковість + мінімум 7 символів.</li>
+</ul>
+<p>При натисканні кнопки викликається <code>_formKey.currentState!.validate()</code>.
+Якщо форма валідна — показується діалог; інакше під полями відображаються
+повідомлення про помилки.</p>
+<h2>Скріншоти</h2>
+<p><img alt="Авторизація" src="../screenshots/lab09_signin.png" />
+<img alt="Авторизація: помилки валідації" src="../screenshots/lab09_signin_error.png" />
+<img alt="Реєстрація" src="../screenshots/lab09_signup.png" />
+<img alt="Реєстрація: помилки валідації" src="../screenshots/lab09_signup_error.png" />
+<img alt="Відновлення паролю" src="../screenshots/lab09_reset.png" />
+<img alt="Відновлення паролю: помилка валідації" src="../screenshots/lab09_reset_error.png" /></p>
+<h2>Запуск</h2>
+<pre><code class="language-bash">cd lab09_auth_validation
+flutter pub get
+flutter run
+</code></pre>
+<h2>APK</h2>
+<p><code>builds/lab09_auth_validation.apk</code></p>
+<h2>Посилання та QR-коди</h2>
+<p><strong>Репозиторій:</strong> <a href="https://github.com/devnazarchuk/uni-10-flutter-labs/tree/main/lab09_auth_validation">https://github.com/devnazarchuk/uni-10-flutter-labs/tree/main/lab09_auth_validation</a></p>
+<p><img alt="QR: репозиторій" src="../qr/repo_lab09.png" /></p>
+<p><strong>Appetize:</strong> <a href="https://appetize.io/app/diro5octc65ec7qke7f3ga43vy">https://appetize.io/app/diro5octc65ec7qke7f3ga43vy</a></p>
+<p><img alt="QR: Appetize" src="../qr/appetize_lab09.png" /></p>
+</body>
+</html>

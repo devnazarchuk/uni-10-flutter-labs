@@ -1,0 +1,14 @@
+# Build artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/pubspec.lock
+builds/
+*.apk
+
+# IDE
+.idea/
+*.iml
+.vscode/

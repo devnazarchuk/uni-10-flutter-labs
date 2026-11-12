@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Лабораторна робота №2</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; color: #1a1a1a;
+          line-height: 1.5; font-size: 10.5pt; max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 20pt; border-bottom: 3px solid #3f51b5; padding-bottom: 6px; }
+  h2 { font-size: 14pt; color: #303f9f; margin-top: 22px; }
+  h3 { font-size: 12pt; }
+  p { text-align: justify; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  th, td { border: 1px solid #bdbdbd; padding: 6px 9px; text-align: left; }
+  th { background: #e8eaf6; }
+  code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
+  pre { background: #f7f7f7; border: 1px solid #ddd; padding: 10px;
+         overflow-x: auto; font-size: 8.5pt; white-space: pre-wrap; }
+  img { max-width: 46%; max-height: 520px; display: inline-block;
+         margin: 4px 1%; border: 1px solid #ddd; border-radius: 6px;
+         vertical-align: top; }
+  a { color: #303f9f; word-break: break-all; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 18px 0; }
+</style>
+</head>
+<body>
+<h1>Лабораторна робота №2</h1>
+<p><strong>Основи мови програмування Dart</strong></p>
+<p><strong>Варіант:</strong> 8 · <strong>Група:</strong> КН-31з · <strong>Виконав:</strong> Назарчук Артем</p>
+<p><strong>Дисципліна:</strong> Мобільна розробка на Flutter</p>
+<p><strong>Репозиторій:</strong> <a href="https://github.com/devnazarchuk/uni-10-flutter-labs">https://github.com/devnazarchuk/uni-10-flutter-labs</a></p>
+<hr />
+<h2>Завдання</h2>
+<p>Написати програму табулювання функції на Dart у заданих межах із заданим
+кроком. Вивести додаткове завдання.</p>
+<h2>Варіант 8</h2>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Функція</td>
+<td><code>y = 16 / x²</code></td>
+</tr>
+<tr>
+<td>Діапазон</td>
+<td><code>(-2; 3]</code></td>
+</tr>
+<tr>
+<td>Крок</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Цикл</td>
+<td><code>while</code></td>
+</tr>
+<tr>
+<td>Додаткове завдання</td>
+<td>середнє арифметичне значень функції</td>
+</tr>
+</tbody>
+</table>
+<h2>Виконання</h2>
+<p>Реалізовано у <code>main.dart</code>. Ліва межа діапазону відкрита, тому табулювання
+починається з <code>x = -1.5</code>. Крок додається через індекс, щоб уникнути
+накопичення похибки обчислень із <code>double</code>.</p>
+<p><strong>Важливо:</strong> точка <code>x = 0</code> входить у діапазон <code>(-2; 3]</code>, але функція
+<code>16 / x²</code> у ній не визначена. Програма коректно пропускає цю точку, виводить
+пояснення та обчислює середнє арифметичне лише для визначених значень.</p>
+<h2>Результат роботи</h2>
+<pre><code>y = 16 / x^2
+range: (-2.0; 3.0], step: 0.5
+
+x = -1.50, y = 7.1111
+x = -1.00, y = 16.0000
+x = -0.50, y = 64.0000
+x = 0.0 -&gt; y is undefined (division by zero), skipped
+x = 0.50, y = 64.0000
+x = 1.00, y = 16.0000
+x = 1.50, y = 7.1111
+x = 2.00, y = 4.0000
+x = 2.50, y = 2.5600
+x = 3.00, y = 1.7778
+
+Note: x = 0 is inside the range, but y = 16 / x^2 is undefined there.
+Number of defined values: 9
+Sum of values:             182.5600
+Arithmetic mean:           20.2844
+</code></pre>
+<p>Повний вивід також збережено у <code>lab02_tabulation/output.txt</code>.</p>
+<h2>Запуск</h2>
+<pre><code class="language-bash">cd lab02_tabulation
+dart run main.dart
+</code></pre>
+<h2>Посилання та QR-коди</h2>
+<p><strong>Репозиторій:</strong> <a href="https://github.com/devnazarchuk/uni-10-flutter-labs/tree/main/lab02_tabulation">https://github.com/devnazarchuk/uni-10-flutter-labs/tree/main/lab02_tabulation</a></p>
+<p><img alt="QR: репозиторій" src="../qr/repo_lab02.png" /></p>
+</body>
+</html>

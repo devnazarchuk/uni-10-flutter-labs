@@ -1,0 +1,37 @@
+{
+  "lab01": {
+    "publicKey": "mnzcvcbtwdeb6v6bxw4wfhaf64",
+    "url": "https://appetize.io/app/mnzcvcbtwdeb6v6bxw4wfhaf64",
+    "manageURL": "https://appetize.io/manage/mnzcvcbtwdeb6v6bxw4wfhaf64"
+  },
+  "lab05": {
+    "publicKey": "pxopwqs5f7u3apty2ygdn7lmr4",
+    "url": "https://appetize.io/app/pxopwqs5f7u3apty2ygdn7lmr4",
+    "manageURL": "https://appetize.io/manage/pxopwqs5f7u3apty2ygdn7lmr4"
+  },
+  "lab06": {
+    "publicKey": "k2wightzaxawedwdaudqebst4u",
+    "url": "https://appetize.io/app/k2wightzaxawedwdaudqebst4u",
+    "manageURL": "https://appetize.io/manage/k2wightzaxawedwdaudqebst4u"
+  },
+  "lab07": {
+    "publicKey": "sphqqoeeqebtc3kzkvcbnmohtm",
+    "url": "https://appetize.io/app/sphqqoeeqebtc3kzkvcbnmohtm",
+    "manageURL": "https://appetize.io/manage/sphqqoeeqebtc3kzkvcbnmohtm"
+  },
+  "lab08": {
+    "publicKey": "ejcsl7on7hguyvz7vxjihkl5ze",
+    "url": "https://appetize.io/app/ejcsl7on7hguyvz7vxjihkl5ze",
+    "manageURL": "https://appetize.io/manage/ejcsl7on7hguyvz7vxjihkl5ze"
+  },
+  "lab09": {
+    "publicKey": "diro5octc65ec7qke7f3ga43vy",
+    "url": "https://appetize.io/app/diro5octc65ec7qke7f3ga43vy",
+    "manageURL": "https://appetize.io/manage/diro5octc65ec7qke7f3ga43vy"
+  },
+  "lab10": {
+    "publicKey": "hxgu6vg7awpu2sloltbxi6o55q",
+    "url": "https://appetize.io/app/hxgu6vg7awpu2sloltbxi6o55q",
+    "manageURL": "https://appetize.io/manage/hxgu6vg7awpu2sloltbxi6o55q"
+  }
+}

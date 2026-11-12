@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Лабораторна робота №1</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; color: #1a1a1a;
+          line-height: 1.5; font-size: 10.5pt; max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 20pt; border-bottom: 3px solid #3f51b5; padding-bottom: 6px; }
+  h2 { font-size: 14pt; color: #303f9f; margin-top: 22px; }
+  h3 { font-size: 12pt; }
+  p { text-align: justify; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  th, td { border: 1px solid #bdbdbd; padding: 6px 9px; text-align: left; }
+  th { background: #e8eaf6; }
+  code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
+  pre { background: #f7f7f7; border: 1px solid #ddd; padding: 10px;
+         overflow-x: auto; font-size: 8.5pt; white-space: pre-wrap; }
+  img { max-width: 46%; max-height: 520px; display: inline-block;
+         margin: 4px 1%; border: 1px solid #ddd; border-radius: 6px;
+         vertical-align: top; }
+  a { color: #303f9f; word-break: break-all; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 18px 0; }
+</style>
+</head>
+<body>
+<h1>Лабораторна робота №1</h1>
+<p><strong>Налаштування робочого середовища. Найпростіший застосунок</strong></p>
+<p><strong>Варіант:</strong> 8 · <strong>Група:</strong> КН-31з · <strong>Виконав:</strong> Назарчук Артем</p>
+<p><strong>Дисципліна:</strong> Мобільна розробка на Flutter</p>
+<p><strong>Репозиторій:</strong> <a href="https://github.com/devnazarchuk/uni-10-flutter-labs">https://github.com/devnazarchuk/uni-10-flutter-labs</a></p>
+<hr />
+<h2>Завдання</h2>
+<p>Створити найпростіший Flutter-застосунок (стандартний counter), зібрати
+Android APK та завантажити його на Appetize.io.</p>
+<h2>Варіант 8</h2>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>seedColor</code></td>
+<td><code>Colors.green</code></td>
+</tr>
+<tr>
+<td>Крок лічильника</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Іконка <code>FloatingActionButton</code></td>
+<td><code>Icons.camera_alt_outlined</code></td>
+</tr>
+<tr>
+<td>Заголовок</td>
+<td><code>КН-31з: Artem's first Flutter App</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Виконання</h2>
+<p>У <code>lib/main.dart</code> створено стандартний застосунок Flutter:</p>
+<ul>
+<li>колірна схема задана через <code>ColorScheme.fromSeed(seedColor: Colors.green)</code>;</li>
+<li>лічильник збільшується на 1 за кожне натискання;</li>
+<li>на <code>FloatingActionButton</code> встановлено іконку <code>Icons.camera_alt_outlined</code>;</li>
+<li>заголовок екрана — <code>КН-31з: Artem's first Flutter App</code>;</li>
+<li>застосунок зібрано для Android (<code>flutter build apk --release</code>) та Web.</li>
+</ul>
+<h2>Скріншоти</h2>
+<p><img alt="Мобільна версія" src="../screenshots/lab01_counter_mobile.png" />
+<img alt="Web-версія" src="../screenshots/lab01_counter_web.png" /></p>
+<h2>Запуск</h2>
+<pre><code class="language-bash">cd lab01_counter
+flutter pub get
+flutter run
+</code></pre>
+<h2>APK</h2>
+<p><code>builds/lab01_counter.apk</code></p>
+<h2>Посилання та QR-коди</h2>
+<p><strong>Репозиторій:</strong> <a href="https://github.com/devnazarchuk/uni-10-flutter-labs/tree/main/lab01_counter">https://github.com/devnazarchuk/uni-10-flutter-labs/tree/main/lab01_counter</a></p>
+<p><img alt="QR: репозиторій" src="../qr/repo_lab01.png" /></p>
+<p><strong>Appetize:</strong> <a href="https://appetize.io/app/mnzcvcbtwdeb6v6bxw4wfhaf64">https://appetize.io/app/mnzcvcbtwdeb6v6bxw4wfhaf64</a></p>
+<p><img alt="QR: Appetize" src="../qr/appetize_lab01.png" /></p>
+</body>
+</html>

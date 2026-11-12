@@ -1,0 +1,7 @@
+name: lab02_tabulation
+description: Лабораторна робота №2 — табулювання функції на Dart.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.13.0
